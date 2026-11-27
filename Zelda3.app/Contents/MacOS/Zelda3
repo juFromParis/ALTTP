@@ -1,0 +1,8 @@
+#!/bin/bash
+# Runs the game from a data folder (assets, settings and saves).
+HERE="$(cd "$(dirname "$0")/.." && pwd)"
+DATA="$HOME/Library/Application Support/Zelda3 Hack"
+mkdir -p "$DATA/saves"
+cp "$HERE/Resources/zelda3_assets.dat" "$HERE/Resources/zelda3.ini" "$DATA/"
+cd "$DATA"
+exec "$HERE/MacOS/zelda3-bin" "$@"

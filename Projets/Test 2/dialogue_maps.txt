@@ -1,0 +1,4 @@
+# Textes propres à une map (éditeur) : <lieu> : <message d'origine> = <message affiché>
+# room = salle (intérieur), area = zone (extérieur). Numéros : dialogue.txt, ligne - 1.
+room 260: 13 = 398
+room 260: 31 = 397
